@@ -1,6 +1,6 @@
 # Cybersecurity Notes
 
-Hi, I'm **Justin Maminta**, a 3rd year IT student in the Philippines. I'm building my skills in cybersecurity, with the goal of landing an **OJT / internship in a SOC or blue team role**.
+Hi, I'm **Justin Maminta**, a 3rd year IT student in the Philippines. I'm building my skills in cybersecurity, with the goal of landing an **OJT / internship in a SOC, GRC or blue team role**.
 
 This repo is where I keep my notes, scripts, and writeups, all in my own words. I write things down to check that I really understand them, not just to copy them.
 
